@@ -8,3 +8,5 @@ class PreferenceBuffer:
             "B": traj_b,
             "preferred": preferred
         })
+
+

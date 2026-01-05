@@ -7,3 +7,5 @@ class AI2ThorEnv:
         done = False
         info = {}
         return obs, done, info
+
+

@@ -14,3 +14,5 @@ rgb = event.frame  # numpy array
 Image.fromarray(rgb).save("frame2.png")
 
 controller.stop()
+
+
