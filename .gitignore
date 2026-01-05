@@ -7,9 +7,8 @@ env/
 venv/
 
 # Data & outputs
-data/
-outputs/
 logs/
+outputs/
 
 # OS / editor
 .vscode/
